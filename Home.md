@@ -41,7 +41,7 @@ Music, when it's made free (as in freedom), can have a tremendous and far-reachi
 
 Lettuce Jam is built with 100% open-source technology and media. Every visual, sound, and line of code on the site is released under an open-source licence. The current version uses the [Wordpress.org](https://wordpress.org/) CMS. It also uses the following open-source plugins:
 
-* [AMP](https://wordpress.org/plugins/amp/)by Automattic
+* [AMP](https://wordpress.org/plugins/amp/) by Automattic
 
 * [BuddyPress](https://buddypress.org/)by TheBuddyPressCommunity
 
