@@ -49,6 +49,8 @@ Lettuce Jam is built with 100% open-source technology and media. Every visual, s
 
 * [Delightful Downloads](https://wordpress.org/plugins/delightful-downloads/) by  Ashley Rich
 
+* [Quest](http://pacethemes.com/wordpress-themes/quest/) by Pace Themes
+
 ### Features
 
 * Streaming: Musicians can stream incomplete versions of their songs and get feedback from their listeners before releasing the final versions.
