@@ -1,4 +1,4 @@
-![Lettuce Jam logo](http://lettucejam.byethost5.com/wp/wp-content/uploads/2016/03/Logo.png)
+![Lettuce Jam logo](http://i.imgur.com/lR3Itrn.png)
 
 # Lettuce Jam: Like Github, but for Musicians
 
