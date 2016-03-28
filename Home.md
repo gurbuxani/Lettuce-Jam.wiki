@@ -53,13 +53,13 @@ Lettuce Jam is built with 100% open-source technology and media. Every visual, s
 
 ### Features
 
-* Streaming: Musicians can stream incomplete versions of their songs and get feedback from their listeners before releasing the final versions.
+* **Streaming:** Musicians can stream incomplete versions of their songs and get feedback from their listeners before releasing the final versions.
 
-* Discovery: Musicians can collaborate with each other using the 'Groups' feature and discover other artists who can influence their style. They can follow fellow creators to keep a track of their latest works.
+* **Discovery:** Musicians can collaborate with each other using the 'Groups' feature and discover other artists who can influence their style. They can follow fellow creators to keep a track of their latest works.
 
-* Database: A large repository of open-source, community-created music files will be of immense value to future generations as they can build upon what's already been created.
+* **Database:** A large repository of open-source, community-created music files will be of immense value to future generations as they can build upon what's already been created.
 
-* Downloads: Musicians can share files in ANY FORMAT. Regardless if their songs were made on a mac or on windows, using proprietary software or not. It's not just a platform for sharing MP3s, they can let users download files in any format.
+* **Downloads:** Musicians can share files in ANY FORMAT. Regardless if their songs were made on a mac or on windows, using proprietary software or not. It's not just a platform for sharing MP3s, they can let users download files in any format.
 
 ### Origins
 The project was launched on 27th March, 2016 at the [Mumbai Hackathon](www.mumbaihackathon.in) by [Ashwin Gurbuxani](www.theashwin.com).
