@@ -45,7 +45,7 @@ Lettuce Jam is built with 100% open-source technology and media. Every visual, s
 
 * [AMP](https://wordpress.org/plugins/amp/) by Automattic
 
-* [BuddyPress](https://buddypress.org/)by TheBuddyPressCommunity
+* [BuddyPress](https://buddypress.org/) by TheBuddyPressCommunity
 
 * [Delightful Downloads](https://wordpress.org/plugins/delightful-downloads/) by  Ashley Rich
 
