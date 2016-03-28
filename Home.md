@@ -18,7 +18,25 @@ Music, when it's made free (as in freedom), can have a tremendous and far-reachi
 
 3. It offers tremendous opportunity for exchange of culture. The world has become a much smaller place thanks to the internet, but with all the cultural awareness music is still usually made by "four people in a jam room". Music that's made across continents can sound radically different and more powerful than what what we're used to.
 
+4. Open-source music makers have the option to release their music for free and reach a wider audience. It's easier because they don't have to pay for a large marketing or production teams. Their merit becomes their marketing.
 
+**Disadvantages of open-source music**
+
+1. Creators have little control over how the community remixes their content.
+
+2. Monitization of open-source music (selling on iTunes, Beatport, etc) is more complicated.
+
+**Advantages of Proprietary Music**
+
+1. Producers of Proprietary Music usually have access to expensive studios and gear. This usually translates to higher quality production. This advantage is rapidly shrinking because of advances in recording technology and the rise of independent producers.
+
+2. There's easier access to marketing and sales teams. Many record labels have tie-ups with brands and media partners, hence it's easier for them to reach a wider audience base.
+
+**Disadvantages of Proprietary Music**
+
+1. It's very hard for upcoming musicians to 'get a break' in the industry. The stereotype of "almost famous" musicians is way too common. A lot of genuinely good music goes unheard because record producers become gatekeepers of distribution.
+
+2. 
 
 
 
