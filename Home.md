@@ -24,7 +24,7 @@ Music, when it's made free (as in freedom), can have a tremendous and far-reachi
 
 1. Creators have little control over how the community remixes their content.
 
-2. Monitization of open-source music (selling on iTunes, Beatport, etc) is more complicated.
+2. Monetization of open-source music (selling on iTunes, Beatport, etc) is more complicated.
 
 **Advantages of Proprietary Music**
 
